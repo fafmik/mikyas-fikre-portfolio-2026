@@ -753,3 +753,18 @@ footer {
     width: 100%;
   }
 }
+@media screen and (max-width: 768px) {
+  #home {
+    display: flex !important;
+    flex-direction: column-reverse !important;
+  }
+
+  #home .home-image {
+    order: -1;
+    width: 100%;
+  }
+
+  #home .home-text {
+    width: 100%;
+  }
+}
