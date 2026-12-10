@@ -1,3 +1,4 @@
+
 /* =================================
    1. GENERAL SETTINGS
 ================================= */
@@ -669,7 +670,14 @@ footer {
     display: flex;
   }
 
-  #home,
+  /* HOME: PHOTO FIRST ON MOBILE */
+  #home {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 35px 20px 50px;
+    gap: 30px;
+  }
+
   #about {
     flex-direction: column;
     text-align: center;
