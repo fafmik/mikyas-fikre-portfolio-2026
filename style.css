@@ -646,7 +646,12 @@ footer {
   }
 }
 
+/* =================================
+   11. MOBILE RESPONSIVE DESIGN
+================================= */
+
 @media (max-width: 768px) {
+
   nav {
     flex-direction: row;
     justify-content: space-between;
@@ -670,12 +675,30 @@ footer {
     display: flex;
   }
 
-  /* HOME: PHOTO FIRST ON MOBILE */
+  /* HOME PAGE: PHOTO FIRST ON MOBILE */
+
   #home {
-    flex-direction: column-reverse;
+    display: flex;
+    flex-direction: column;
     text-align: center;
     padding: 35px 20px 50px;
     gap: 30px;
+  }
+
+  #home .home-image {
+    order: -1;
+    width: 100%;
+    flex: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #home .home-text {
+    order: 0;
+    width: 100%;
+    max-width: 100%;
+    flex: none;
   }
 
   #about {
@@ -750,21 +773,6 @@ footer {
   }
 
   .project-card {
-    width: 100%;
-  }
-}
-@media screen and (max-width: 768px) {
-  #home {
-    display: flex !important;
-    flex-direction: column-reverse !important;
-  }
-
-  #home .home-image {
-    order: -1;
-    width: 100%;
-  }
-
-  #home .home-text {
     width: 100%;
   }
 }
